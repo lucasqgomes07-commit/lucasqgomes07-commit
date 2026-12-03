@@ -54,7 +54,6 @@ Sou estudante de Ciência da Computação no **CESUPA** e trabalho na **SIM Segu
 | 🫐 [**Ouro do Pará**](https://github.com/lucasqgomes07-commit/ouro-do-para) | SPA em React sobre o açaí, "o ouro do Pará", feita em Laboratório de Desenvolvimento Web. | ![React](https://img.shields.io/badge/-React-0A0A0A?style=flat-square&logo=react&logoColor=00E5FF) ![JS](https://img.shields.io/badge/-JS-0A0A0A?style=flat-square&logo=javascript&logoColor=00E5FF) |
 | 🔗 [**DevLinks**](https://github.com/lucasqgomes07-commit/devlink) | Página de links responsiva, projeto final do curso Discover da Rocketseat. | ![HTML](https://img.shields.io/badge/-HTML-0A0A0A?style=flat-square&logo=html5&logoColor=00E5FF) ![CSS](https://img.shields.io/badge/-CSS-0A0A0A?style=flat-square&logo=css&logoColor=00E5FF) ![JS](https://img.shields.io/badge/-JS-0A0A0A?style=flat-square&logo=javascript&logoColor=00E5FF) |
 | 💊 [**BLOOM**](https://github.com/lucasqgomes07-commit/bloom) | Organizador de comprimidos inteligente para dar autonomia à pessoa idosa, desenvolvido no projeto Make.CS (Modelagem e Prototipação). | ![SketchUp](https://img.shields.io/badge/-SketchUp-0A0A0A?style=flat-square&logo=sketchup&logoColor=00E5FF) ![3D](https://img.shields.io/badge/-Impress%C3%A3o%203D-0A0A0A?style=flat-square) |
-| 🥬 **CeasaConecta** | Marketplace web que conecta feirantes da CEASA a compradores, com painel do vendedor, chat e gestão de pedidos. | ![HTML](https://img.shields.io/badge/-HTML/CSS/JS-0A0A0A?style=flat-square&logo=html5&logoColor=00E5FF) |
 
 ---
 
