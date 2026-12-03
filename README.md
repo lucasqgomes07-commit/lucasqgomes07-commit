@@ -12,7 +12,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/lucas-gomes-9aa469446"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn" /></a>
   <a href="mailto:lucasqgomes07@gmail.com"><img src="https://img.shields.io/badge/E--mail-0A0A0A?style=for-the-badge&logo=gmail&logoColor=B388FF" alt="E-mail" /></a>
-  <img src="https://komarev.com/ghpvc/?username=lucasqgomes07-commit&style=for-the-badge&color=7F00FF&label=VISITAS" alt="Visitas ao perfil" />
 </p>
 
 ---
@@ -73,14 +72,6 @@ Sou estudante de Ciência da Computação no **CESUPA** e trabalho na **SIM Segu
   <img src="https://img.shields.io/badge/VS%20Code-0A0A0A?style=for-the-badge&logo=visualstudiocode&logoColor=00E5FF" alt="VS Code" />
   <img src="https://img.shields.io/badge/Claude-0A0A0A?style=for-the-badge&logo=claude&logoColor=B388FF" alt="Claude" />
   <img src="https://img.shields.io/badge/Gemini-0A0A0A?style=for-the-badge&logo=googlegemini&logoColor=00E5FF" alt="Gemini" />
-</p>
-
----
-
-## 📊 Atividade no GitHub
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lucasqgomes07-commit&bg_color=0D1117&color=00E5FF&line=7F00FF&point=FFFFFF&area=true&area_color=7F00FF&hide_border=true" width="100%" alt="Gráfico de atividade" />
 </p>
 
 ---
