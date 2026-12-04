@@ -23,15 +23,15 @@ const lucas = {
   nome:        "Lucas Quadros Gomes",
   local:       "Belém, Pará — Amazônia 🇧🇷",
   formacao:    "Ciência da Computação @ CESUPA (2º semestre)",
-  trabalho:    "SIM Segurança e Monitoramento — CFTV, monitoramento remoto e sensores",
+  empresa:     "Proprietário da SIM Segurança e Monitoramento — CFTV, monitoramento remoto e sensores",
   interesses:  ["desenvolvimento web", "games", "cibersegurança", "IA aplicada", "inovação"],
   agora:       "aprendendo React e aprimorando o inglês",
 };
 ```
 
-Sou estudante de Ciência da Computação no **CESUPA** e trabalho na **SIM Segurança e Monitoramento**, empresa de segurança eletrônica em Belém, onde atuo em várias frentes do dia a dia: operação, propostas de CFTV para clientes e ferramentas internas com IA. Gosto de transformar problemas reais em produtos, seja um jogo de tabuleiro que ensina criptografia, seja uma embalagem feita de caroço de açaí.
+Sou estudante de Ciência da Computação no **CESUPA** e proprietário da **SIM Segurança e Monitoramento**, empresa de segurança eletrônica em Belém, onde cuido de tudo um pouco: operação, propostas de CFTV para clientes e ferramentas internas com IA. Gosto de transformar problemas reais em produtos, seja um jogo de tabuleiro que ensina criptografia, seja uma embalagem feita de caroço de açaí.
 
-> 🇺🇸 **In English:** I'm a Computer Science student at CESUPA (Belém, Brazil) and I work at SIM Segurança e Monitoramento, an electronic security company (CCTV, remote monitoring, sensors). I enjoy hackathons, games and turning real-world problems into products — from a cryptography board game to a bio-based packaging startup made from açaí seeds. Currently learning React and improving my English.
+> 🇺🇸 **In English:** I'm a Computer Science student at CESUPA (Belém, Brazil) and the owner of SIM Segurança e Monitoramento, an electronic security company (CCTV, remote monitoring, sensors). I enjoy hackathons, games and turning real-world problems into products — from a cryptography board game to a bio-based packaging startup made from açaí seeds. Currently learning React and improving my English.
 
 ---
 
@@ -39,9 +39,9 @@ Sou estudante de Ciência da Computação no **CESUPA** e trabalho na **SIM Segu
 
 | | |
 |---|---|
-| 🥈 **AMAS — 2º lugar no Torneio de Inovação SENAI/FIEPA (2026)** | Cofundador da AMAS (*Amazonian Material from Açaí Seeds*): um biocompósito que reaproveita o caroço de açaí descartado para substituir o plástico em embalagens, começando por tigelas para açaiterias. O prêmio incluiu mentoria com o empresário Marcos Da-Ré. |
+| 🥈 **AMAS — 2º lugar no Hackathon SENAI de Inovação (2026)** | Cofundador da AMAS (*Amazonian Material from Açaí Seeds*): um biocompósito que reaproveita o caroço de açaí descartado para substituir o plástico em embalagens, começando por tigelas para açaiterias. O prêmio incluiu mentoria com o empresário Marcos Da-Ré. |
 | 🛡️ **Hackathon de Cibersegurança — Equipe Blackout (2026)** | Desenvolvi e apresentei com a equipe uma solução de segurança digital em um pitch de 5 minutos. |
-| 🏢 **SIM Segurança e Monitoramento** | Atuação em operação e gestão; criei formulários internos em HTML, propostas comerciais de CFTV, análise de ROI e uma apresentação sobre adoção de IA na empresa. |
+| 🏢 **SIM Segurança e Monitoramento** | Proprietário: cuido da operação e da gestão; criei formulários internos em HTML, propostas comerciais de CFTV, análise de ROI e uma apresentação sobre adoção de IA na empresa. |
 
 ---
 
@@ -52,7 +52,7 @@ Sou estudante de Ciência da Computação no **CESUPA** e trabalho na **SIM Segu
 | 🔐 [**Operação César**](https://github.com/lucasqgomes07-commit/operacao-cesar) | *Serious game* de tabuleiro sobre criptografia: Cifra de César, força bruta, cifra de substituição e análise de frequência. Inclui GDD, regras, tabuleiro e cartas gerados por código. | ![Python](https://img.shields.io/badge/-Python-0A0A0A?style=flat-square&logo=python&logoColor=00E5FF) |
 | 🎮 [**Jogos do Girotto**](https://github.com/lucasqgomes07-commit/jogos-do-girotto) | Coletânea de 3 jogos no terminal (Quiz, Cobra na Caixa e Gousmas War) com menu interativo, turnos e aleatoriedade. | ![C](https://img.shields.io/badge/-C-0A0A0A?style=flat-square&logo=c&logoColor=00E5FF) |
 | 🫐 [**Ouro do Pará**](https://github.com/lucasqgomes07-commit/ouro-do-para) | SPA em React sobre o açaí, "o ouro do Pará", feita em Laboratório de Desenvolvimento Web. | ![React](https://img.shields.io/badge/-React-0A0A0A?style=flat-square&logo=react&logoColor=00E5FF) ![JS](https://img.shields.io/badge/-JS-0A0A0A?style=flat-square&logo=javascript&logoColor=00E5FF) |
-| 🔗 [**DevLinks**](https://github.com/lucasqgomes07-commit/devlink) | Página de links responsiva, projeto final do curso Discover da Rocketseat. | ![HTML](https://img.shields.io/badge/-HTML-0A0A0A?style=flat-square&logo=html5&logoColor=00E5FF) ![CSS](https://img.shields.io/badge/-CSS-0A0A0A?style=flat-square&logo=css&logoColor=00E5FF) ![JS](https://img.shields.io/badge/-JS-0A0A0A?style=flat-square&logo=javascript&logoColor=00E5FF) |
+| 🔗 [**DevLinks**](https://github.com/lucasqgomes07-commit/devlink) | Página de links responsiva, projeto final do curso Discover da Rocketseat, também entregue em Laboratório de Desenvolvimento Web (CESUPA). | ![HTML](https://img.shields.io/badge/-HTML-0A0A0A?style=flat-square&logo=html5&logoColor=00E5FF) ![CSS](https://img.shields.io/badge/-CSS-0A0A0A?style=flat-square&logo=css&logoColor=00E5FF) ![JS](https://img.shields.io/badge/-JS-0A0A0A?style=flat-square&logo=javascript&logoColor=00E5FF) |
 | 💊 [**BLOOM**](https://github.com/lucasqgomes07-commit/bloom) | Organizador de comprimidos inteligente para dar autonomia à pessoa idosa, desenvolvido no projeto Make.CS (Modelagem e Prototipação). | ![SketchUp](https://img.shields.io/badge/-SketchUp-0A0A0A?style=flat-square&logo=sketchup&logoColor=00E5FF) ![3D](https://img.shields.io/badge/-Impress%C3%A3o%203D-0A0A0A?style=flat-square) |
 
 ---
